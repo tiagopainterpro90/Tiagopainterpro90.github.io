@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tiago Painters Pro | Seattle Painting Services</title>
+<meta name="description" content="Interior and exterior painting, cabinets, pressure washing and drywall preparation in Seattle & surrounding areas. Free estimates. Text (425) 737-2680. Se habla español.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#F3F3F5;color:#112D51}
+header{background:#112D51;color:#F3F3F5;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;position:sticky;top:0}
+.logo{font-weight:800;font-size:20px;letter-spacing:.5px}
+.logo span{color:#D4263E}
+.logo small{display:block;font-size:11px;font-weight:600;letter-spacing:2px;color:#F3F3F5;opacity:.85;margin-top:2px}
+.btn{display:inline-block;background:#D4263E;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:12px;font-size:16px}
+.btn.outline{background:transparent;border:2px solid #F3F3F5;color:#F3F3F5}
+.hero{background:#112D51;color:#F3F3F5;padding:48px 20px 56px}
+.hero .wrap{max-width:900px;margin:0 auto}
+.pill{display:inline-block;border:1px solid rgba(243,243,245,.5);border-radius:999px;padding:6px 14px;font-size:13px;letter-spacing:2px;font-weight:600;margin-bottom:20px}
+h1{font-size:clamp(34px,7vw,58px);line-height:1.05;text-transform:uppercase;margin-bottom:18px}
+h1 span{color:#D4263E}
+.hero p{font-size:18px;line-height:1.6;opacity:.92;max-width:640px;margin-bottom:14px}
+.espanol{font-weight:700;color:#F3F3F5}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.note{margin-top:16px;font-size:14px;opacity:.85}
+section{padding:48px 20px}
+.wrap{max-width:900px;margin:0 auto}
+h2{font-size:30px;margin-bottom:20px;text-transform:uppercase}
+h2 span{color:#D4263E}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#fff;border-radius:16px;padding:22px;box-shadow:0 2px 10px rgba(17,45,81,.08)}
+.card h3{margin-bottom:8px;font-size:19px}
+.card p{line-height:1.55;opacity:.9}
+.dark{background:#112D51;color:#F3F3F5}
+form{background:#fff;color:#112D51;border-radius:16px;padding:24px;display:grid;gap:14px;max-width:640px}
+label{font-weight:600;font-size:14px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #c9d2de;border-radius:10px;font-size:16px;font-family:inherit}
+button.btn{border:none;cursor:pointer;text-align:center}
+footer{background:#112D51;color:#F3F3F5;padding:28px 20px;text-align:center;font-size:14px;line-height:1.7}
+footer a{color:#F3F3F5}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">TIAGO PAINTERS <span>PRO</span><small>SEATTLE · PAINTING SERVICES</small></div>
+  <a class="btn" href="sms:+14257372680">Text (425) 737-2680</a>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="pill">● SEATTLE &amp; SURROUNDING AREAS</div>
+    <h1>Painting done <span>right</span>, start to finish</h1>
+    <p>We transform your spaces with passion, quality, and professionalism — interior and exterior painting, cabinets, and pressure washing for homes and businesses.</p>
+    <p class="espanol">¡Se habla español!</p>
+    <div class="cta">
+      <a class="btn" href="#estimate">Get My Free Estimate</a>
+      <a class="btn outline" href="sms:+14257372680">Text (425) 737-2680</a>
+    </div>
+    <p class="note">Text only, please — no calls. Send us a text and we'll get right back to you.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Our <span>services</span></h2>
+    <div class="grid">
+      <div class="card"><h3>Interior Painting</h3><p>Walls, ceilings, doors and trim with clean lines and careful preparation.</p></div>
+      <div class="card"><h3>Exterior Painting</h3><p>Siding, trim and fences, prepped and painted to last in Pacific Northwest weather.</p></div>
+      <div class="card"><h3>Cabinet Painting</h3><p>Give your kitchen a fresh new look for a fraction of the cost of replacing cabinets.</p></div>
+      <div class="card"><h3>Pressure Washing</h3><p>Driveways, siding, decks and walkways washed clean before painting or on their own.</p></div>
+      <div class="card"><h3>Drywall &amp; Preparation</h3><p>Patching, sanding and surface preparation so the paint goes on smooth.</p></div>
+      <div class="card"><h3>Free Estimates</h3><p>Text us photos of your project and we'll give you a free, no-obligation estimate.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="estimate">
+  <div class="wrap">
+    <h2>Get your <span>free estimate</span></h2>
+    <form id="estimateForm">
+      <div><label for="name">Your name</label><input id="name" required></div>
+      <div><label for="phone">Your phone (for texting)</label><input id="phone" type="tel" required></div>
+      <div><label for="service">Service</label>
+        <select id="service">
+          <option>Interior painting</option><option>Exterior painting</option>
+          <option>Cabinet painting</option><option>Pressure washing</option>
+          <option>Drywall / preparation</option><option>Other</option>
+        </select></div>
+      <div><label for="details">Tell us about your project</label><textarea id="details" rows="4" placeholder="City, rooms or areas, approximate size..."></textarea></div>
+      <button class="btn" type="submit">Send by Text Message</button>
+      <p style="font-size:13px;opacity:.8">Tapping send opens your text messages with everything filled in — just press send. Prefer email? <a href="mailto:tiagopainterpro90@gmail.com">tiagopainterpro90@gmail.com</a></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <strong>TIAGO PAINTERS PRO</strong><br>
+  Seattle &amp; Surrounding Areas · ¡Se habla español!<br>
+  Text only: <a href="sms:+14257372680">(425) 737-2680</a> · <a href="mailto:tiagopainterpro90@gmail.com">tiagopainterpro90@gmail.com</a><br>
+  Instagram: <a href="https://instagram.com/tiago_painterspro">@tiago_painterspro</a>
+</footer>
+
+<script>
+document.getElementById('estimateForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var msg='Hi Tiago Painters Pro! I would like a free estimate.\n'
+    +'Name: '+document.getElementById('name').value+'\n'
+    +'Phone: '+document.getElementById('phone').value+'\n'
+    +'Service: '+document.getElementById('service').value+'\n'
+    +'Project: '+document.getElementById('details').value;
+  window.location.href='sms:+14257372680?&body='+encodeURIComponent(msg);
+});
+</script>
+</body>
+</html>
